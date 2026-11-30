@@ -174,7 +174,7 @@ function buildReviewCard(question, index, picked) {
   title.textContent = (index + 1) + ". " + question.q;
 
   head.appendChild(title);
-  head.appendChild(buildReportLink(question, picked));
+  //head.appendChild(buildReportLink(question, picked));
   card.appendChild(head);
 
   for (var j = 0; j < question.o.length; j++) {
@@ -234,7 +234,7 @@ function finishExam() {
   if (percent >= 50) {
     message = "Pass";
   } else {
-    message = "Fail. It is ok. You can try again.";
+    message = "Fail";
   }
 
   document.getElementById("scoreText").textContent = score + " / " + examQs.length;
