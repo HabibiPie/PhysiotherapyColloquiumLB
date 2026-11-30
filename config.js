@@ -1,6 +1,6 @@
 var CONFIG = {
   siteTitle: "Colloquium Mock Test",
-  tagline:   "Physiotherapy students · free practice",
+  tagline:   "Doesnt include Cases, just questions",
 
   name:     "Qasem Ahmad",
   role:     "Physiotherapist",
