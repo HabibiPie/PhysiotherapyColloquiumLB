@@ -7,7 +7,7 @@ var CONFIG = {
   focus:    "Neurological - Pediatric - Rehabilitation",
   linkedin: "https://www.linkedin.com/in/qasemahmad25",
 
-  whishNumber: "+961 70 603 476",
+  whishNumber: "you thought",
   reportEmail: "PhysiotherapyColloquiumLB@gmail.com",
   examSize:    50,
   examMinutes: 50,
