@@ -27,43 +27,42 @@
 })();
 
 //doantion button
-function setupCoffee() {
-  var coffeeModal = document.getElementById("coffeeModal");
+//function setupCoffee() {
+//  var coffeeModal = document.getElementById("coffeeModal");
 
-  document.getElementById("whishNumber").textContent = CONFIG.whishNumber;
+//  document.getElementById("whishNumber").textContent = CONFIG.whishNumber;
 
   //open popup
-  document.getElementById("coffeeBtn").onclick = function() {
-    coffeeModal.classList.remove("hide");
-  };
+//  document.getElementById("coffeeBtn").onclick = function() {
+//    coffeeModal.classList.remove("hide");
+//  };
 
   //close popup
-  document.getElementById("closeBtn").onclick = function() {
-    coffeeModal.classList.add("hide");
-  };
+//  document.getElementById("closeBtn").onclick = function() {
+//    coffeeModal.classList.add("hide");
+//  };
 
-  coffeeModal.onclick = function(e) {
-    if (e.target === coffeeModal) {
-      coffeeModal.classList.add("hide");
-    }
-  };
+  //coffeeModal.onclick = function(e) {
+    //if (e.target === coffeeModal) {
+      //coffeeModal.classList.add("hide");
+    //}
+  //};
 
   //copy number
-  document.getElementById("copyBtn").onclick = function() {
-    var btn = this;
+  //document.getElementById("copyBtn").onclick = function() {
+    //var btn = this;
 
-    try {
-      navigator.clipboard.writeText(CONFIG.whishNumber).then(function() {
-        btn.textContent = "Copied ✓";
+    //try {
+      //navigator.clipboard.writeText(CONFIG.whishNumber).then(function() {
+        //btn.textContent = "Copied";
 
-        setTimeout(function() {
-          btn.textContent = "Copy number";
-        }, 1500);
-      });
-    } catch (e) {
+        //setTimeout(function() {
+          //btn.textContent = "Copy number";
+        //}, 1500);
+      //});
+    //} catch (e) {
       //number visisble anyway
-    }
-  };
-}
-
-setupCoffee();
+    //}
+  //};
+//} 
+//setupCoffee();
